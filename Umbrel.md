@@ -1,5 +1,3 @@
-# Umbrel
-
 Guide for running Canary on [Umbrel](https://umbrel.com/).
 
 ## ntfy notifications
